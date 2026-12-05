@@ -19,7 +19,8 @@ Pod::Spec.new do |s|
     'RNImagePickerPrivacyInfo' => ['ios/PrivacyInfo.xcprivacy'],
   }
 
-  s.frameworks   = 'Photos','PhotosUI', 'AVFoundation', 'CoreMedia'
+  # CoreServices: the UTType functions and kUTType constants in ios/
+  s.frameworks   = 'Photos','PhotosUI', 'AVFoundation', 'CoreMedia', 'CoreServices'
 
   if defined?(install_modules_dependencies) != nil
     install_modules_dependencies(s)
